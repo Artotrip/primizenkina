@@ -21,7 +21,10 @@ Portfolio of Maria Primizenkina (content marketer): static landing + PDF. Texts 
 - Tools shown: design (Figma, Photoshop), AI (GPT Images 2.6, Nano Banana 2.1, Magnific, Claude), sites and email (ModX, WordPress, Tilda, OpenCart, Bitrix24). The AI image models were named by the user on 2026-12-01, the rest is from the résumé.
 
 ## Photo
-`assets/img/maria.jpg` — 4:5 crop of the photo the user sent (source is only 640×640, so keep it ≤ 290 px wide on screen). Used in the landing hero, on the PDF cover and on the PDF contacts page. No filters or retouching.
+`assets/img/maria-avatar.jpg` — square 340×340 head-and-shoulders crop of the photo the user sent, always shown as a circle beside the name (≤ 200 px on the landing). Used in the landing hero, on the PDF cover and on the PDF contacts page. No filters or retouching. The user rejected a large rectangular portrait.
+
+## Cache
+GitHub Pages and browsers cache CSS and images. The stylesheet is linked as `assets/styles.css?v=N`: bump N in `index.html` on every CSS change, and give a replaced image a new file name. Otherwise visitors get new HTML with old styles.
 
 ## Contacts shown
 Telegram and phone only (what Maria asked for). The résumé e-mail is intentionally not on the page.
