@@ -20,5 +20,8 @@ Portfolio of Maria Primizenkina (content marketer): static landing + PDF. Texts 
 - Direction tiles (landing `.dir`, PDF cover `.tile`) show the whole work, never a cropped fragment.
 - Tools shown: design (Figma, Photoshop), AI (GPT Images 2.6, Nano Banana 2.1, Magnific, Claude), sites and email (ModX, WordPress, Tilda, OpenCart, Bitrix24). The AI image models were named by the user on 2026-12-01, the rest is from the résumé.
 
+## Photo
+`assets/img/maria.jpg` — 4:5 crop of the photo the user sent (source is only 640×640, so keep it ≤ 290 px wide on screen). Used in the landing hero, on the PDF cover and on the PDF contacts page. No filters or retouching.
+
 ## Contacts shown
 Telegram and phone only (what Maria asked for). The résumé e-mail is intentionally not on the page.

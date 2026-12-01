@@ -56,10 +56,13 @@ body { font-size: 18px; }
 .cover { padding: 64px; }
 .cover__grid { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 520px; grid-template-rows: minmax(0, 1fr); gap: 56px; }
 .cover__l { display: flex; flex-direction: column; align-items: flex-start; }
-.cover h1 { margin-top: 26px; font-family: var(--display); font-weight: 500; font-size: 132px; line-height: .93; letter-spacing: -.035em; }
-.cover__lead { margin-top: 36px; max-width: 640px; font-size: 22px; line-height: 1.45; color: var(--ink-2); }
+.cover h1 { margin-top: 26px; font-family: var(--display); font-weight: 500; font-size: 124px; line-height: .93; letter-spacing: -.035em; }
+.cover__bottom { margin-top: auto; align-self: stretch; display: flex; gap: 36px; }
+.cover__photo { flex: none; width: 232px; height: 290px; object-fit: cover; border-radius: 24px; }
+.cover__info { display: flex; flex-direction: column; justify-content: space-between; padding: 2px 0; }
+.cover__lead { max-width: 600px; font-size: 21px; line-height: 1.45; color: var(--ink-2); }
 .cover__lead b { font-weight: 500; color: var(--ink); }
-.cover__contacts { margin-top: auto; display: flex; gap: 12px; }
+.cover__contacts { display: flex; gap: 12px; }
 .cc { display: inline-flex; align-items: center; gap: 12px; height: 60px; padding: 0 26px 0 22px; border-radius: 999px; font-family: var(--display); font-weight: 500; font-size: 20px; }
 .cc .ic { width: 24px; height: 24px; }
 .cc--dark { background: var(--ink); color: #fff; }
@@ -89,6 +92,7 @@ body { font-size: 18px; }
 /* last page */
 .end { background: var(--ink); color: #fff; padding: 64px; }
 .end .eyebrow { align-self: flex-start; background: #312d3d; color: #d8d4e3; font-size: 16px; height: 40px; padding: 0 18px; }
+.end__photo { position: absolute; right: 64px; top: 64px; width: 248px; height: 310px; object-fit: cover; border-radius: 24px; }
 .end h2 { margin-top: 24px; font-family: var(--display); font-weight: 500; font-size: 112px; line-height: .95; letter-spacing: -.035em; }
 .end__links { margin-top: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 .end .clink { padding: 36px; border-radius: 24px; }
