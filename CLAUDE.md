@@ -13,7 +13,7 @@ Portfolio of Maria Primizenkina (content marketer): static landing + PDF. Texts 
 ## Design rules
 - Pastel palette: lilac / butter / sky / peach / sage plates on a cool off-white, ink `#24212d`. One tone per section (`.t-lilac` etc.).
 - Font: Fixel Display (headings) + Fixel Text (body). No script/calligraphic fonts, no default Google fonts, no default icon sets (Lucide, Font Awesome, emoji).
-- Source images are low-res (sent via messenger). Never display a work wider than its native width: `--w` on `.shot` caps it.
+- Works were replaced with originals from Maria on 2026-12-01 (banners 1440×585 and ~1080 square, email 1280×6685, etc.). Still low-res, as first sent via messenger: both cashback emails (600×700), yudaev.oil (1728×1117) and the photo (640×640). Never display a work wider than its native width: `--w` on `.shot` caps it.
 - Facts and numbers come only from Maria's résumé and her own bullet list; do not invent clients or results.
 - Russian copy follows the `russian-writing-antislop` skill.
 - PDF: no `box-shadow` on anything inside `.pg`. Chrome writes shadows into the PDF in a way macOS Preview and iOS render as solid grey boxes (MuPDF shows them fine, so it hides the bug). Check the built PDF with the system engine: split a page out and run `sips -s format png page.pdf --out page.png`.
