@@ -90,13 +90,14 @@ ul { list-style: none; }
 .hero { padding: clamp(40px, 7vw, 96px) 0 clamp(40px, 5vw, 64px); }
 .eyebrow { display: inline-flex; align-items: center; height: 36px; padding: 0 16px; border-radius: 999px; background: var(--lilac); color: var(--lilac-d); font-family: var(--display); font-weight: 500; font-size: 15px; }
 .hero h1 {
-  margin-top: 24px;
+  margin: 0;
   font-family: var(--display); font-weight: 500;
   font-size: clamp(40px, 9.6vw, 132px);
   line-height: .94; letter-spacing: -.035em;
 }
-.hero__top { display: flex; align-items: center; justify-content: space-between; gap: clamp(20px, 3vw, 48px); }
-.hero__photo { flex: none; width: clamp(128px, 15vw, 200px); height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 50%; }
+/* the photo is centred on the name itself, so the label sits outside this row */
+.hero__top { display: flex; align-items: center; justify-content: space-between; gap: clamp(20px, 3vw, 48px); margin-top: 24px; }
+.hero__photo { flex: none; width: clamp(128px, 15vw, 200px); height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 50%; position: relative; top: clamp(2px, .45vw, 6px); }
 .hero__row { display: flex; align-items: flex-end; justify-content: space-between; gap: 32px 48px; flex-wrap: wrap; margin-top: clamp(24px, 3.4vw, 44px); }
 .hero__lead { max-width: 620px; font-size: clamp(18px, 1.55vw, 22px); line-height: 1.45; color: var(--ink-2); }
 .hero__lead b { font-weight: 500; color: var(--ink); }
@@ -272,9 +273,12 @@ ul { list-style: none; }
   .shot__zoom { display: none; }
 }
 @media (max-width: 720px) {
-  .hero__top { flex-direction: column-reverse; align-items: flex-start; gap: 22px; }
-  .hero__photo { width: 104px; }
-  .hero h1 { font-size: clamp(40px, 11.4vw, 80px); margin-top: 18px; }
+  /* phone: small photo and the label in one row, the name below */
+  .hero__head { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 20px 14px; }
+  .hero__top { display: contents; }
+  .hero__photo { grid-row: 1; grid-column: 1; width: 64px; top: 0; }
+  .hero__head .eyebrow { grid-row: 1; grid-column: 2; justify-self: start; padding: 0 12px; font-size: clamp(12px, 3.5vw, 14px); white-space: nowrap; }
+  .hero h1 { grid-row: 2; grid-column: 1 / -1; font-size: clamp(40px, 11.4vw, 80px); }
 }
 @media (max-width: 560px) {
   body { font-size: 16px; }

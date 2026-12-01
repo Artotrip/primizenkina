@@ -92,8 +92,9 @@ body { font-size: 18px; }
 /* last page */
 .end { background: var(--ink); color: #fff; padding: 64px; }
 .end .eyebrow { align-self: flex-start; background: #312d3d; color: #d8d4e3; font-size: 16px; height: 40px; padding: 0 18px; }
-.end__photo { position: absolute; right: 64px; top: 64px; width: 220px; height: 220px; object-fit: cover; border-radius: 50%; }
-.end h2 { margin-top: 24px; font-family: var(--display); font-weight: 500; font-size: 112px; line-height: .95; letter-spacing: -.035em; }
+.end__top { display: flex; align-items: center; justify-content: space-between; margin-top: 24px; }
+.end__photo { flex: none; width: 220px; height: 220px; object-fit: cover; border-radius: 50%; }
+.end h2 { margin: 0; font-family: var(--display); font-weight: 500; font-size: 112px; line-height: .95; letter-spacing: -.035em; }
 .end__links { margin-top: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 .end .clink { padding: 36px; border-radius: 24px; }
 .end .clink__top { font-size: 18px; }

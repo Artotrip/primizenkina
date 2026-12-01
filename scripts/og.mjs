@@ -9,7 +9,7 @@ await page.emulateMediaFeatures([{ name: 'prefers-reduced-motion', value: 'reduc
 await page.setViewport({ width: 1200, height: 630, deviceScaleFactor: 1 });
 await page.goto(pathToFileURL(path.join(root, 'index.html')).href, { waitUntil: 'networkidle0' });
 // preview: no header, name + lead + direction tiles peeking from below
-await page.addStyleTag({ content: '.top{display:none}.hero{padding-top:56px}.hero__cta{display:none}.hero h1{font-size:112px}.hero__photo{width:180px}.dirs{margin-top:44px}' });
+await page.addStyleTag({ content: '.top{display:none}.hero{padding-top:56px}.hero__cta{display:none}.hero h1{font-size:112px}.hero__photo{width:190px}.dirs{margin-top:44px}' });
 await page.evaluate(() => document.fonts.ready);
 await page.screenshot({ path: path.join(root, 'assets/og.jpg'), type: 'jpeg', quality: 88 });
 await browser.close();
