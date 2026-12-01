@@ -16,6 +16,9 @@ Portfolio of Maria Primizenkina (content marketer): static landing + PDF. Texts 
 - Source images are low-res (sent via messenger). Never display a work wider than its native width: `--w` on `.shot` caps it.
 - Facts and numbers come only from Maria's résumé and her own bullet list; do not invent clients or results.
 - Russian copy follows the `russian-writing-antislop` skill.
+- PDF: no `box-shadow` on anything inside `.pg`. Chrome writes shadows into the PDF in a way macOS Preview and iOS render as solid grey boxes (MuPDF shows them fine, so it hides the bug). Check the built PDF with the system engine: split a page out and run `sips -s format png page.pdf --out page.png`.
+- Direction tiles (landing `.dir`, PDF cover `.tile`) show the whole work, never a cropped fragment.
+- Tools shown: design (Figma, Photoshop), AI (GPT Images 2.6, Nano Banana 2.1, Magnific, Claude), sites and email (ModX, WordPress, Tilda, OpenCart, Bitrix24). The AI image models were named by the user on 2026-12-01, the rest is from the résumé.
 
 ## Contacts shown
 Telegram and phone only (what Maria asked for). The résumé e-mail is intentionally not on the page.
